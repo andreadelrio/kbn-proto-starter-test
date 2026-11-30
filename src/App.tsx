@@ -16,7 +16,7 @@ import {
  * own nav items stay visible but only the ids listed here open a page.
  */
 const PAGES: Record<string, { readonly title: string; readonly render: () => React.ReactNode }> = {
-  'my-page': { title: 'My page', render: () => <MyPage /> },
+  'my-page': { title: 'Guardrails Test', render: () => <MyPage /> },
 };
 
 const FIRST_PAGE = 'my-page';
@@ -42,7 +42,7 @@ const Prototype = () => {
         // Adds this prototype's page to the top of Kibana's Observability menu.
         navItems={(nav) => ({
           ...nav,
-          primaryItems: [{ id: 'my-page', label: 'My page', iconType: 'cube', href: '#' }, ...nav.primaryItems],
+          primaryItems: [{ id: 'my-page', label: 'Guardrails Test', iconType: 'cube', href: '#' }, ...nav.primaryItems],
         })}
         activeNavItem={currentPage}
         onNavigate={(id) => {
